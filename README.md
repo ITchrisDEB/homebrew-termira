@@ -14,6 +14,14 @@ The formula builds termira from its source archive: Homebrew installs Rust for t
 It installs the binary, the man pages, the bash, zsh and fish completions, the terminfo entry and, on Linux, the
 `.desktop` launcher and the icons.
 
+## macOS app: first launch
+
+After each install or upgrade of the app, run once:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Termira.app
+```
+
 ## Update and remove
 
 ```sh
